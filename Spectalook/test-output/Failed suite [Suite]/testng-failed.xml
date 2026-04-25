@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Failed suite [Suite]]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Testing on Chrome Browser(failed)(failed)">
+    <parameter name="Browser" value="Chrome"/>
+    <classes>
+      <class name="test_Pack.Verifying_HeaderSection_in_Homepage">
+        <methods>
+          <include name="Clear_Objects"/>
+          <include name="CreatePOMObject"/>
+          <include name="OpenBrowser"/>
+          <include name="Verifying_HomeTryOn_Tab"/>
+          <include name="Close_Browser"/>
+          <include name="TakeScreenshot_Of_Failed_Test_Methods"/>
+        </methods>
+      </class> <!-- test_Pack.Verifying_HeaderSection_in_Homepage -->
+    </classes>
+  </test> <!-- Testing on Chrome Browser(failed)(failed) -->
+  <test thread-count="5" name="Testing on Firefox Browser(failed)(failed)">
+    <parameter name="Browser" value="Firefox"/>
+    <classes>
+      <class name="test_Pack.Verifying_HeaderSection_in_Homepage">
+        <methods>
+          <include name="CreatePOMObject"/>
+          <include name="Clear_Objects"/>
+          <include name="OpenBrowser"/>
+          <include name="Verifying_HomeTryOn_Tab"/>
+          <include name="Close_Browser"/>
+          <include name="TakeScreenshot_Of_Failed_Test_Methods"/>
+        </methods>
+      </class> <!-- test_Pack.Verifying_HeaderSection_in_Homepage -->
+    </classes>
+  </test> <!-- Testing on Firefox Browser(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Suite]] -->
